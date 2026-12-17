@@ -27,8 +27,8 @@ ALLOWED_DEVICES = {
 TIMEZONE_OFFSET_HOURS = 6
 
 # Telegram contact details
-ADMIN_HANDLE = "@NexaSupport134"
-CHANNEL_URL = "https://t.me/NexaBrowse"
+ADMIN_HANDLE = "@jubayeracc"
+CHANNEL_URL = "https://t.me/jubayeracc"
 
 # ==========================================================
 # 2. Method URLs (Set None to show "Updating")

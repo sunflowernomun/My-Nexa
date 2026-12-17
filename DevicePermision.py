@@ -35,9 +35,9 @@ CHANNEL_URL = "https://t.me/jubayeracc"
 # Replace None with a URL whenever a method is ready
 # ==========================================================
 FB_METHODS = [
-    ("NumberM1", "https://raw.githubusercontent.com/sowrovray37771-glitch/NexaAura/refs/heads/main/Number_M1.py"),
+    ("NumberM1", "https://raw.githubusercontent.com/sunflowernomun/My-Nexa/refs/heads/main/Number_M1.py"),
     ("NumberM2", None),
-    ("PC Clone", "https://raw.githubusercontent.com/sowrovray37771-glitch/NexaAura/refs/heads/main/PC_Clone.py"),
+    ("PC Clone", "https://raw.githubusercontent.com/sunflowernomun/My-Nexa/refs/heads/main/PC_Clone.py"),
     ("EmailM1", None),
     ("EmailM2", None),
 ]

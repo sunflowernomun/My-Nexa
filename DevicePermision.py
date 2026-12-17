@@ -16,7 +16,7 @@ from tkinter import messagebox
 # (Access remains valid for the entire expiry date; expires the next day)
 # ==========================================================
 ALLOWED_DEVICES = {
-    "9C60BAF6-66BB-5E6F-C07C-4E66F9AC88BA": "2026-12-30",
+    "",
     "03000200-0400-0500-0006-000700080009": "2026-12-17",
     "34444335-3132-4B44-5050-28C5C83860FF": "2027-01-11",
     
@@ -27,8 +27,8 @@ ALLOWED_DEVICES = {
 TIMEZONE_OFFSET_HOURS = 6
 
 # Telegram contact details
-ADMIN_HANDLE = "@NexaSupport134"
-CHANNEL_URL = "https://t.me/NexaBrowse"
+ADMIN_HANDLE = "@jubayeracc"
+CHANNEL_URL = "https://t.me/jubayeracc"
 
 # ==========================================================
 # 2. Method URLs (Set None to show "Updating")
